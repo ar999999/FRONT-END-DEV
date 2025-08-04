@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Parallax Scrolling Example</title>
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      font-family: sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    .parallax {
+      /* Full height */
+      height: 100vh;
+      /* Create the parallax scrolling effect */
+      background-attachment: fixed;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+
+    .parallax-1 {
+      background-image: url('https://source.unsplash.com/1600x900/?mountains');
+    }
+
+    .parallax-2 {
+      background-image: url('https://source.unsplash.com/1600x900/?forest');
+    }
+
+    .parallax-3 {
+      background-image: url('https://source.unsplash.com/1600x900/?beach');
+    }
+
+    .content {
+      padding: 60px 20px;
+      text-align: center;
+      background-color: white;
+      font-size: 20px;
+      line-height: 1.6;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 40px;
+    }
+
+    /* Responsive fix for iOS Safari (background-attachment: fixed is not supported) */
+    @supports (-webkit-touch-callout: none) {
+      .parallax {
+        background-attachment: scroll;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="parallax parallax-1"></div>
+
+  <div class="content">
+    <h1>Welcome to My Parallax Page</h1>
+    <p>This section scrolls over the background. You can add any content here: text, images, or buttons.</p>
+  </div>
+
+  <div class="parallax parallax-2"></div>
+
+  <div class="content">
+    <h1>More Content</h1>
+    <p>This is another scrollable section. Try adding services, features, or about info here.</p>
+  </div>
+
+  <div class="parallax parallax-3"></div>
+
+  <div class="content">
+    <h1>Footer Area</h1>
+    <p>You can put contact info, social links, or a footer here. Parallax effects make the page feel dynamic and modern.</p>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  background-color: #ffffff;
+  width: 300px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  padding: 39px ;
+  transition: transform 0.9s ease;
+}
+
+.card:hover {
+  transform: translateY(-9px);
+}
+
+.avatar {
+  width: 100px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+h2 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.bio {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.socials a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #555;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.socials a:hover {
+  color: #0077b5; /* LinkedIn Blue */
+}

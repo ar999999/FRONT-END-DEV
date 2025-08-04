@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #1d1f20;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.countdown {
+  display: flex;
+  gap: 20px;
+  text-align: center;
+}
+
+.time {
+  background: #2a2c2f;
+  padding: 20px 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.number {
+  font-size: 3rem;
+  font-weight: bold;
+  display: block;
+  animation: flip 0.5s ease-in-out;
+}
+
+.label {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  color: #aaa;
+}
+
+/* Flip animation */
+@keyframes flip {
+  0% {
+    transform: rotateX(90deg);
+    opacity: 0;
+  }
+  100% {
+    transform: rotateX(0);
+    opacity: 1;
+  }
+}
